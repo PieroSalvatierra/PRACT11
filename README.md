@@ -1,2 +1,14 @@
 # PRACT11
-Implementación del Patrón de Diseño Decorator para la Cafetería Negrito.
+
+## Patrón Decorator
+
+Proyecto desarrollado en Java utilizando el patrón Decorator.
+
+### Parte I
+Control de bebidas y complementos.
+
+### Parte II
+Implementación de tamaños:
+- N (Normal)
+- M (Mediano)
+- G (Grande)
